@@ -14,3 +14,5 @@ If you're planning a trip to Dubai and want to [Rent Porsche in Dubai](https://s
 - When you're ready to book, be sure to have all your documents in order. You'll need your passport and driver's license, as well as a credit card for the deposit.
 
 - Once you arrive in Dubai, pick up your rental car and enjoy driving around this beautiful city!
+
+[Rent Camaro in Dubai](https://sscarrental.ae/products/chevrolet-camaro-convertible)
