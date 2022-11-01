@@ -5,7 +5,7 @@ Dubai is a city of luxury, and what better way to enjoy it than by ? But with so
 
 How to rent a luxury car in Dubai
 
-If you're planning a trip to Dubai and want to rent a luxury car, there are a few things you need to know. Here are some tips on how to rent a luxury car in Dubai:
+If you're planning a trip to Dubai and want to [Rent Porsche in Dubai](https://sscarrental.ae/taxons/porsche), there are a few things you need to know. Here are some tips on how to rent a luxury car in Dubai:
 
 - First, decide what kind of car you want. There are many different luxury cars available for rent in Dubai, so take some time to narrow down your options.
 
